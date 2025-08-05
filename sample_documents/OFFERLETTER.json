@@ -1,0 +1,14 @@
+{
+  "source_file": "sample_documents/OFFERLETTER.pdf",
+  "page_count": 171,
+  "image_count": 1,
+  "converter": "FallbackConverter (PyMuPDF)",
+  "images": [
+    {
+      "filename": "page_001_img_000.png",
+      "path": "sample_documents/images/page_001_img_000.png",
+      "page": 1,
+      "index": 0
+    }
+  ]
+}
